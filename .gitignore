@@ -1,0 +1,40 @@
+# === Secrets & Credentials ===
+.env
+.env.local
+
+# === Account Data (PRIVATE) ===
+emails.txt
+emails_used.txt
+result.txt
+result_account.txt
+failed.txt
+
+# === Debug Logs & Screenshots ===
+logs/
+*.png
+*.jpg
+*.webp
+
+# === Python Cache ===
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+
+# === Playwright ===
+.playwright/
+
+# === IDE & OS ===
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+
+# === HAR files (besar, jangan di-commit) ===
+*.har

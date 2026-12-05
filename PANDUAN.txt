@@ -1,0 +1,112 @@
+================================================================
+  MUSE AI CREATOR BOT - PANDUAN PENGGUNAAN
+================================================================
+
+DESKRIPSI
+---------
+Bot otomatis membuat akun Muse AI (muse.ai) menggunakan:
+- Playwright + Chrome TLS fingerprint (curl_cffi)
+- Outlook OTP Reader API
+- Proxy Residential USA (wajib)
+- Capsolver (Turnstile CAPTCHA)
+
+================================================================
+CARA INSTALL (PERTAMA KALI)
+================================================================
+
+1. Pastikan Python 3.10+ terinstall dan ada di PATH
+   Download: https://python.org/downloads
+   WAJIB centang "Add Python to PATH"
+
+2. Double-klik install.bat
+   Otomatis install semua library dan browser Chromium
+
+3. Edit file .env
+   Isi semua API key, proxy USA, dan invite code
+
+================================================================
+FORMAT emails.txt (INPUT)
+================================================================
+
+Satu akun Outlook per baris:
+  email|password|refresh_token|client_id
+
+Contoh:
+  john.doe2024@outlook.com|Pass123!|M.C540_SN1...|9e5f94bc-...
+
+================================================================
+FORMAT OUTPUT
+================================================================
+
+result_account.txt  → akun Muse AI untuk dijual/dipakai:
+  email@outlook.com|SESSION_TOKEN
+
+result.txt          → credentials Outlook (backup):
+  email|pass|refresh_token|client_id
+
+Cara buyer login pakai session token:
+  1. Install ekstensi Cookie-Editor di Chrome
+  2. Buka https://muse.ai
+  3. Add cookie:
+       Name  : session
+       Value : (session token dari result_account.txt)
+       Domain: muse.ai
+  4. Refresh halaman → langsung masuk
+
+================================================================
+CARA MENJALANKAN
+================================================================
+
+Double-klik start.bat
+
+Bot akan:
+  1. Tampil statistik email fresh
+  2. Tanya berapa akun yang ingin dibuat
+  3. Proses registrasi satu per satu via Playwright + API
+  4. Simpan session ke result_account.txt
+
+================================================================
+CATATAN PENTING
+================================================================
+
+- WAJIB pakai proxy USA (Muse AI blokir non-US IP)
+- Session token valid beberapa jam setelah dibuat
+- Buyer disarankan langsung pakai session setelah beli
+- Jangan share .env dan emails.txt
+
+================================================================
+STRUKTUR FOLDER
+================================================================
+
+Muse AI Creator/
+├── start.bat             <- Double-klik untuk mulai
+├── install.bat           <- Install pertama kali
+├── main.py               <- Entry point
+├── .env                  <- Konfigurasi (PRIVATE)
+├── .env.example          <- Template konfigurasi
+├── emails.txt            <- Input akun Outlook
+├── emails_used.txt       <- Tracking email terpakai
+├── result_account.txt    <- OUTPUT: email|session_token
+├── result.txt            <- OUTPUT: outlook credentials
+├── failed.txt            <- Akun yang gagal
+├── requirements.txt      <- Library Python
+├── PANDUAN.txt           <- File ini
+├── api/
+│   └── muse.py           <- Muse AI API client
+├── core/
+│   ├── account_creator.py
+│   ├── models.py
+│   └── runner.py
+├── services/
+│   ├── browser/muse_playwright.py
+│   ├── otp/outlook_reader.py
+│   ├── proxy/usa_proxy.py
+│   └── sms/virtual_number.py
+├── utils/
+│   ├── fake_data.py
+│   ├── email_parser.py
+│   ├── logger.py
+│   └── result_writer.py
+└── logs/                 <- Screenshot debug (auto-generated)
+
+================================================================
