@@ -1,0 +1,482 @@
+19:43:01 [DEBUG] [otp] [OTP] Loaded 342 credentials dari emails.txt
+19:43:01 [INFO] [runner] [Runner] 10 email | 3 threads | proxy=ON
+19:43:01 [INFO] [runner] [Runner] Ctrl+C sekali = graceful | dua kali = force quit
+19:43:01 [INFO] [creator] ============================================================
+19:43:01 [INFO] [creator] [Creator] Starting: McclearyMessore976@outlook.com
+19:43:01 [INFO] [creator] ============================================================
+19:43:01 [INFO] [creator] [Creator] USA Proxy session=lj108t6z
+19:43:01 [INFO] [creator] [Creator] PRE — prime inbox McclearyMessore976@outlook.com
+19:43:01 [INFO] [otp] [OTP] Priming inbox McclearyMessore976@outlook.com...
+19:43:02 [INFO] [creator] ============================================================
+19:43:02 [INFO] [creator] [Creator] Starting: WillseyStikeleather71@outlook.com
+19:43:02 [INFO] [creator] ============================================================
+19:43:02 [INFO] [creator] [Creator] USA Proxy session=llz0lmuy
+19:43:02 [INFO] [creator] [Creator] PRE — prime inbox WillseyStikeleather71@outlook.com
+19:43:02 [INFO] [otp] [OTP] Priming inbox WillseyStikeleather71@outlook.com...
+19:43:03 [INFO] [otp] [OTP] Prime OK
+19:43:03 [INFO] [creator] [Creator] Identity: Olivia Jones | DOB=2001-05-31
+19:43:03 [INFO] [creator] [Creator] Starting Playwright (headless Chrome + USA proxy)...
+19:43:04 [INFO] [creator] ============================================================
+19:43:04 [INFO] [creator] [Creator] Starting: RigelVenner225@outlook.com
+19:43:04 [INFO] [creator] ============================================================
+19:43:04 [INFO] [creator] [Creator] USA Proxy session=kayfv6t6
+19:43:04 [INFO] [creator] [Creator] PRE — prime inbox RigelVenner225@outlook.com
+19:43:04 [INFO] [otp] [OTP] Priming inbox RigelVenner225@outlook.com...
+19:43:04 [INFO] [playwright] [PW] Opening https://muse.ai
+19:43:04 [INFO] [otp] [OTP] Prime OK
+19:43:04 [INFO] [creator] [Creator] Identity: Emma Perez | DOB=1995-09-02
+19:43:04 [INFO] [creator] [Creator] Starting Playwright (headless Chrome + USA proxy)...
+19:43:05 [INFO] [playwright] [PW] Opening https://muse.ai
+19:43:06 [INFO] [otp] [OTP] Prime OK
+19:43:06 [INFO] [creator] [Creator] Identity: Lucas Garcia | DOB=1999-01-17
+19:43:06 [INFO] [creator] [Creator] Starting Playwright (headless Chrome + USA proxy)...
+19:43:06 [INFO] [playwright] [PW] Opening https://muse.ai
+19:43:14 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_homepage_1793018594.png
+19:43:14 [INFO] [playwright] [PW] Clicking 'Use phone or email'...
+19:43:14 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_use_email_click_1793018594.png
+19:43:24 [INFO] [playwright] [PW] Looking for 'Create account' or 'Sign up'...
+19:43:24 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_create_click_1793018604.png
+19:43:24 [INFO] [playwright] [PW] Looking for email input...
+19:43:24 [INFO] [playwright] [PW] Email input: input[placeholder*='email' i]
+19:43:26 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_homepage_1793018606.png
+19:43:26 [INFO] [playwright] [PW] Clicking 'Use phone or email'...
+19:43:26 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_use_email_click_1793018606.png
+19:43:26 [INFO] [playwright] [PW] Looking for 'Create account' or 'Sign up'...
+19:43:26 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_create_click_1793018606.png
+19:43:26 [INFO] [playwright] [PW] Looking for email input...
+19:43:26 [INFO] [playwright] [PW] Email input: input[placeholder*='email' i]
+19:43:27 [INFO] [playwright] [PW] Email entered: McclearyMessore976@outlook.com
+19:43:27 [INFO] [playwright] [PW] Submit via button[type='submit']
+19:43:29 [INFO] [playwright] [PW] Email entered: WillseyStikeleather71@outlook.com
+19:43:29 [INFO] [playwright] [PW] Submit via button[type='submit']
+19:43:30 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_email_submit_1793018610.png
+19:43:30 [INFO] [playwright] [PW] Getting OTP...
+19:43:30 [INFO] [otp] [OTP] Polling McclearyMessore976@outlook.com (max 180s, after=1793018610.4075067)
+19:43:32 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_email_submit_1793018612.png
+19:43:32 [INFO] [playwright] [PW] Getting OTP...
+19:43:32 [INFO] [otp] [OTP] Polling WillseyStikeleather71@outlook.com (max 180s, after=1793018612.223739)
+19:43:32 [DEBUG] [otp] [OTP] OTP=074075 terlalu lama (received=2026-10-26T08:17:21Z) — skip
+19:43:32 [DEBUG] [otp] [OTP] Belum ada OTP baru #1 elapsed=0s
+19:43:35 [DEBUG] [otp] [OTP] OTP=017445 terlalu lama (received=2026-10-26T08:17:28Z) — skip
+19:43:35 [DEBUG] [otp] [OTP] Belum ada OTP baru #1 elapsed=0s
+19:43:37 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_homepage_1793018617.png
+19:43:37 [INFO] [playwright] [PW] Clicking 'Use phone or email'...
+19:43:37 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_use_email_click_1793018617.png
+19:43:37 [INFO] [playwright] [PW] Looking for 'Create account' or 'Sign up'...
+19:43:37 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_create_click_1793018617.png
+19:43:37 [INFO] [playwright] [PW] Looking for email input...
+19:43:37 [INFO] [playwright] [PW] Email input: input[placeholder*='email' i]
+19:43:37 [DEBUG] [otp] [OTP] OTP=074075 terlalu lama (received=2026-10-26T08:17:21Z) — skip
+19:43:37 [DEBUG] [otp] [OTP] Belum ada OTP baru #2 elapsed=3s
+19:43:40 [INFO] [playwright] [PW] Email entered: RigelVenner225@outlook.com
+19:43:42 [INFO] [otp] [OTP] OTP=303536 (attempt #3, elapsed=6s)
+19:43:42 [INFO] [playwright] [PW] OTP=303536
+19:43:42 [INFO] [playwright] [PW] OTP entered (single field)
+19:43:42 [INFO] [otp] [OTP] OTP=096385 (attempt #2, elapsed=3s)
+19:43:42 [INFO] [playwright] [PW] OTP=096385
+19:43:42 [INFO] [playwright] [PW] OTP entered (single field)
+19:43:46 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_otp_1793018626.png
+19:43:46 [INFO] [playwright] [PW] Filling: Olivia Jones | DOB=2001-05-31
+19:43:46 [INFO] [playwright] [PW] DOB via select dropdowns
+19:43:46 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_before_submit_1793018626.png
+19:43:47 [INFO] [playwright] [PW] Final submit via button:has-text('Confirm')
+19:43:50 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_otp_1793018626.png
+19:43:50 [INFO] [playwright] [PW] Filling: Emma Perez | DOB=1995-09-02
+19:43:50 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_before_submit_1793018630.png
+19:43:55 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_submit_1793018635.png
+19:43:55 [INFO] [playwright] [PW] Staying at disclosure page (no credit card needed): https://muse.ai/
+19:43:55 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_at_disclosure_1793018635.png
+19:43:56 [INFO] [playwright] [PW] Waitlist API: {'status': 401, 'ok': False}
+19:43:58 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_waitlist_1793018638.png
+19:43:59 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_submit_1793018639.png
+19:44:09 [INFO] [playwright] [PW] Staying at disclosure page (no credit card needed): https://muse.ai/access/verification
+19:44:09 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_at_disclosure_1793018649.png
+19:44:09 [INFO] [playwright] [PW] Set password: {'status': 403, 'ok': False}
+19:44:09 [INFO] [playwright] [PW] Redeeming B6OMPD
+19:44:10 [INFO] [playwright] [PW] Waitlist API: {'status': 403, 'ok': False}
+19:44:12 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_waitlist_1793018652.png
+19:44:13 [INFO] [playwright] [PW] Set password: {'status': 403, 'ok': False}
+19:44:13 [INFO] [playwright] [PW] Redeeming B6OMPD
+19:44:32 [WARNING] [playwright] [PW] B6OMPD redeem failed - do manually
+19:44:32 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_redeem_1793018672.png
+19:44:32 [INFO] [playwright] [PW] Extracting cookies...
+19:44:32 [INFO] [playwright] [PW] Cookies: ['X-AB', 'datr', 'ig_did', 'wd', 'dpr', 'hatch_native_auth_temp', 'hatch_native_auth_device', '_fbp', 'fr', 'hatch_sess', '__Host-hatch_one_tap', 'fs', 'ps_l', 'ps_n']
+19:44:32 [INFO] [playwright] [PW] Final URL: https://muse.ai/access/verification
+19:44:32 [INFO] [playwright] [PW] Session key: hatch_sess
+19:44:32 [INFO] [playwright] [PW] Result: success=True | url=https://muse.ai/access/verification
+19:44:32 [INFO] [creator] [Creator] SUCCESS: WillseyStikeleather71@outlook.com | session=OK
+19:44:32 [INFO] [creator] ============================================================
+19:44:32 [INFO] [creator] [Creator] Starting: HenriquesSoliz133@outlook.com
+19:44:32 [INFO] [creator] ============================================================
+19:44:32 [INFO] [creator] [Creator] USA Proxy session=mkhwlj6d
+19:44:32 [INFO] [creator] [Creator] PRE — prime inbox HenriquesSoliz133@outlook.com
+19:44:32 [INFO] [otp] [OTP] Priming inbox HenriquesSoliz133@outlook.com...
+19:44:34 [INFO] [otp] [OTP] Prime OK
+19:44:34 [INFO] [creator] [Creator] Identity: Harper Rodriguez | DOB=1999-05-07
+19:44:34 [INFO] [creator] [Creator] Starting Playwright (headless Chrome + USA proxy)...
+19:44:34 [INFO] [playwright] [PW] Opening https://muse.ai
+19:44:39 [WARNING] [playwright] [PW] B6OMPD redeem failed - do manually
+19:44:40 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_redeem_1793018679.png
+19:44:40 [INFO] [playwright] [PW] Extracting cookies...
+19:44:40 [INFO] [playwright] [PW] Cookies: ['X-AB', 'datr', 'ig_did', 'wd', 'dpr', '_fbp', 'fr', 'ps_l', 'ps_n', 'hatch_native_auth_csrf', 'hatch_native_auth_temp', 'hatch_native_auth_device', 'hatch_native_auth_state']
+19:44:40 [INFO] [playwright] [PW] Final URL: https://muse.ai/?aymh_complete=1
+19:44:40 [INFO] [playwright] [PW] Session key: hatch_native_auth_temp
+19:44:40 [INFO] [playwright] [PW] Result: success=True | url=https://muse.ai/?aymh_complete=1
+19:44:40 [INFO] [creator] [Creator] SUCCESS: McclearyMessore976@outlook.com | session=OK
+19:44:40 [INFO] [creator] ============================================================
+19:44:40 [INFO] [creator] [Creator] Starting: MuthartBarstad715@outlook.com
+19:44:40 [INFO] [creator] ============================================================
+19:44:40 [INFO] [creator] [Creator] USA Proxy session=h2q2jgrn
+19:44:40 [INFO] [creator] [Creator] PRE — prime inbox MuthartBarstad715@outlook.com
+19:44:40 [INFO] [otp] [OTP] Priming inbox MuthartBarstad715@outlook.com...
+19:44:42 [INFO] [otp] [OTP] Prime OK
+19:44:42 [INFO] [creator] [Creator] Identity: Lucas Martin | DOB=1988-07-07
+19:44:42 [INFO] [creator] [Creator] Starting Playwright (headless Chrome + USA proxy)...
+19:44:42 [INFO] [playwright] [PW] Opening https://muse.ai
+19:44:43 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_email_submit_1793018683.png
+19:44:43 [INFO] [playwright] [PW] Getting OTP...
+19:44:43 [INFO] [otp] [OTP] Polling RigelVenner225@outlook.com (max 180s, after=1793018683.1170568)
+19:44:44 [DEBUG] [otp] [OTP] OTP=074166 terlalu lama (received=2026-10-26T10:56:17Z) — skip
+19:44:44 [DEBUG] [otp] [OTP] Belum ada OTP baru #1 elapsed=0s
+19:44:47 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_homepage_1793018687.png
+19:44:47 [INFO] [playwright] [PW] Clicking 'Use phone or email'...
+19:44:47 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_use_email_click_1793018687.png
+19:44:47 [INFO] [playwright] [PW] Looking for 'Create account' or 'Sign up'...
+19:44:47 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_create_click_1793018687.png
+19:44:47 [INFO] [playwright] [PW] Looking for email input...
+19:44:47 [INFO] [playwright] [PW] Email input: input[placeholder*='email' i]
+19:44:48 [DEBUG] [otp] [OTP] OTP=074166 terlalu lama (received=2026-10-26T10:56:17Z) — skip
+19:44:48 [DEBUG] [otp] [OTP] Belum ada OTP baru #2 elapsed=3s
+19:44:50 [INFO] [playwright] [PW] Email entered: HenriquesSoliz133@outlook.com
+19:44:52 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_homepage_1793018692.png
+19:44:52 [INFO] [playwright] [PW] Clicking 'Use phone or email'...
+19:44:52 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_use_email_click_1793018692.png
+19:44:52 [INFO] [playwright] [PW] Looking for 'Create account' or 'Sign up'...
+19:44:52 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_create_click_1793018692.png
+19:44:52 [INFO] [playwright] [PW] Looking for email input...
+19:44:52 [INFO] [playwright] [PW] Email input: input[placeholder*='email' i]
+19:44:53 [DEBUG] [otp] [OTP] OTP=074166 terlalu lama (received=2026-10-26T10:56:17Z) — skip
+19:44:53 [DEBUG] [otp] [OTP] Belum ada OTP baru #3 elapsed=6s
+19:44:58 [DEBUG] [otp] [OTP] OTP=074166 terlalu lama (received=2026-10-26T10:56:17Z) — skip
+19:44:55 [INFO] [playwright] [PW] Email entered: MuthartBarstad715@outlook.com
+19:45:00 [INFO] [playwright] [PW] Submit via button[type='submit']
+19:46:47 [DEBUG] [otp] [OTP] Belum ada OTP baru #4 elapsed=9s
+19:46:47 [INFO] [playwright] [PW] Submit via button[type='submit']
+19:46:50 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_email_submit_1793018810.png
+19:46:50 [INFO] [playwright] [PW] Getting OTP...
+19:46:50 [INFO] [otp] [OTP] Polling HenriquesSoliz133@outlook.com (max 180s, after=1793018810.8143961)
+19:46:50 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_email_submit_1793018810.png
+19:46:50 [INFO] [playwright] [PW] Getting OTP...
+19:46:50 [INFO] [otp] [OTP] Polling MuthartBarstad715@outlook.com (max 180s, after=1793018810.8780026)
+19:46:51 [DEBUG] [otp] [OTP] OTP=320488 terlalu lama (received=2026-10-26T11:18:22Z) — skip
+19:46:51 [DEBUG] [otp] [OTP] Belum ada OTP baru #1 elapsed=0s
+19:46:51 [DEBUG] [otp] [OTP] OTP=035744 terlalu lama (received=2026-10-26T11:33:12Z) — skip
+19:46:51 [DEBUG] [otp] [OTP] Belum ada OTP baru #1 elapsed=0s
+19:46:53 [DEBUG] [otp] [OTP] OTP=074166 terlalu lama (received=2026-10-26T10:56:17Z) — skip
+19:46:53 [DEBUG] [otp] [OTP] Belum ada OTP baru #5 elapsed=12s
+19:46:55 [INFO] [otp] [OTP] OTP=206284 (attempt #2, elapsed=3s)
+19:46:55 [INFO] [playwright] [PW] OTP=206284
+19:46:55 [INFO] [playwright] [PW] OTP entered (single field)
+19:46:56 [DEBUG] [otp] [OTP] OTP=035744 terlalu lama (received=2026-10-26T11:33:12Z) — skip
+19:46:56 [DEBUG] [otp] [OTP] Belum ada OTP baru #2 elapsed=3s
+19:46:57 [DEBUG] [otp] [OTP] OTP=074166 terlalu lama (received=2026-10-26T10:56:17Z) — skip
+19:46:57 [DEBUG] [otp] [OTP] Belum ada OTP baru #6 elapsed=15s
+19:47:01 [DEBUG] [otp] [OTP] OTP=035744 terlalu lama (received=2026-10-26T11:33:12Z) — skip
+19:47:01 [DEBUG] [otp] [OTP] Belum ada OTP baru #3 elapsed=6s
+19:47:02 [DEBUG] [otp] [OTP] OTP=074166 terlalu lama (received=2026-10-26T10:56:17Z) — skip
+19:47:02 [DEBUG] [otp] [OTP] Belum ada OTP baru #7 elapsed=18s
+19:47:03 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_otp_1793018819.png
+19:47:03 [INFO] [playwright] [PW] Filling: Lucas Martin | DOB=1988-07-07
+19:47:03 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_before_submit_1793018823.png
+19:47:05 [DEBUG] [otp] [OTP] OTP=035744 terlalu lama (received=2026-10-26T11:33:12Z) — skip
+19:47:05 [DEBUG] [otp] [OTP] Belum ada OTP baru #4 elapsed=9s
+19:47:07 [DEBUG] [otp] [OTP] OTP=074166 terlalu lama (received=2026-10-26T10:56:17Z) — skip
+19:47:07 [DEBUG] [otp] [OTP] Belum ada OTP baru #8 elapsed=21s
+19:47:09 [DEBUG] [otp] [OTP] OTP=035744 terlalu lama (received=2026-10-26T11:33:12Z) — skip
+19:47:09 [DEBUG] [otp] [OTP] Belum ada OTP baru #5 elapsed=12s
+19:47:12 [DEBUG] [otp] [OTP] OTP=074166 terlalu lama (received=2026-10-26T10:56:17Z) — skip
+19:47:12 [DEBUG] [otp] [OTP] Belum ada OTP baru #9 elapsed=24s
+19:47:12 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_submit_1793018832.png
+19:47:12 [INFO] [playwright] [PW] Staying at disclosure page (no credit card needed): https://muse.ai/access/disclosure
+19:47:12 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_at_disclosure_1793018832.png
+19:47:13 [DEBUG] [otp] [OTP] OTP=035744 terlalu lama (received=2026-10-26T11:33:12Z) — skip
+19:47:13 [DEBUG] [otp] [OTP] Belum ada OTP baru #6 elapsed=15s
+19:47:14 [INFO] [playwright] [PW] Waitlist API: {'status': 403, 'ok': False}
+19:47:16 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_waitlist_1793018836.png
+19:47:16 [DEBUG] [otp] [OTP] OTP=074166 terlalu lama (received=2026-10-26T10:56:17Z) — skip
+19:47:16 [DEBUG] [otp] [OTP] Belum ada OTP baru #10 elapsed=27s
+19:47:16 [INFO] [playwright] [PW] Set password: {'status': 403, 'ok': False}
+19:47:16 [INFO] [playwright] [PW] Redeeming B6OMPD
+19:47:17 [DEBUG] [otp] [OTP] OTP=035744 terlalu lama (received=2026-10-26T11:33:12Z) — skip
+19:47:17 [DEBUG] [otp] [OTP] Belum ada OTP baru #7 elapsed=18s
+19:47:21 [DEBUG] [otp] [OTP] OTP=074166 terlalu lama (received=2026-10-26T10:56:17Z) — skip
+19:47:21 [DEBUG] [otp] [OTP] Belum ada OTP baru #11 elapsed=30s
+19:47:22 [DEBUG] [otp] [OTP] OTP=035744 terlalu lama (received=2026-10-26T11:33:12Z) — skip
+19:47:22 [DEBUG] [otp] [OTP] Belum ada OTP baru #8 elapsed=21s
+19:47:25 [DEBUG] [otp] [OTP] OTP=074166 terlalu lama (received=2026-10-26T10:56:17Z) — skip
+19:47:25 [DEBUG] [otp] [OTP] Belum ada OTP baru #12 elapsed=33s
+19:47:26 [DEBUG] [otp] [OTP] OTP=035744 terlalu lama (received=2026-10-26T11:33:12Z) — skip
+19:47:26 [DEBUG] [otp] [OTP] Belum ada OTP baru #9 elapsed=24s
+19:47:30 [DEBUG] [otp] [OTP] OTP=074166 terlalu lama (received=2026-10-26T10:56:17Z) — skip
+19:47:30 [DEBUG] [otp] [OTP] Belum ada OTP baru #13 elapsed=36s
+19:47:31 [DEBUG] [otp] [OTP] OTP=035744 terlalu lama (received=2026-10-26T11:33:12Z) — skip
+19:47:31 [DEBUG] [otp] [OTP] Belum ada OTP baru #10 elapsed=27s
+19:47:34 [DEBUG] [otp] [OTP] OTP=074166 terlalu lama (received=2026-10-26T10:56:17Z) — skip
+19:47:34 [DEBUG] [otp] [OTP] Belum ada OTP baru #14 elapsed=39s
+19:47:36 [WARNING] [playwright] [PW] B6OMPD redeem failed - do manually
+19:47:36 [DEBUG] [otp] [OTP] OTP=035744 terlalu lama (received=2026-10-26T11:33:12Z) — skip
+19:47:36 [DEBUG] [otp] [OTP] Belum ada OTP baru #11 elapsed=30s
+19:47:36 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_redeem_1793018856.png
+19:47:36 [INFO] [playwright] [PW] Extracting cookies...
+19:47:36 [INFO] [playwright] [PW] Cookies: ['X-AB', 'datr', 'ig_did', 'ps_l', 'ps_n', 'wd', 'hatch_native_auth_temp', 'hatch_native_auth_device', 'dpr', '_fbp', 'fr', 'hatch_sess', '__Host-hatch_one_tap', 'fs']
+19:47:36 [INFO] [playwright] [PW] Final URL: https://muse.ai/access/disclosure
+19:47:36 [INFO] [playwright] [PW] Session key: hatch_sess
+19:47:36 [INFO] [playwright] [PW] Result: success=True | url=https://muse.ai/access/disclosure
+19:47:36 [INFO] [creator] [Creator] SUCCESS: MuthartBarstad715@outlook.com | session=OK
+19:47:36 [INFO] [creator] ============================================================
+19:47:36 [INFO] [creator] [Creator] Starting: LavenderLitzenberger0009@outlook.com
+19:47:36 [INFO] [creator] ============================================================
+19:47:36 [INFO] [creator] [Creator] USA Proxy session=jkceiofg
+19:47:36 [INFO] [creator] [Creator] PRE — prime inbox LavenderLitzenberger0009@outlook.com
+19:47:36 [INFO] [otp] [OTP] Priming inbox LavenderLitzenberger0009@outlook.com...
+19:47:38 [INFO] [otp] [OTP] Prime OK
+19:47:38 [INFO] [creator] [Creator] Identity: Carter Harris | DOB=1997-08-25
+19:47:38 [INFO] [creator] [Creator] Starting Playwright (headless Chrome + USA proxy)...
+19:47:38 [INFO] [playwright] [PW] Opening https://muse.ai
+19:47:38 [DEBUG] [otp] [OTP] OTP=074166 terlalu lama (received=2026-10-26T10:56:17Z) — skip
+19:47:38 [DEBUG] [otp] [OTP] Belum ada OTP baru #15 elapsed=42s
+19:47:40 [DEBUG] [otp] [OTP] OTP=035744 terlalu lama (received=2026-10-26T11:33:12Z) — skip
+19:47:40 [DEBUG] [otp] [OTP] Belum ada OTP baru #12 elapsed=33s
+19:47:43 [DEBUG] [otp] [OTP] OTP=074166 terlalu lama (received=2026-10-26T10:56:17Z) — skip
+19:47:43 [DEBUG] [otp] [OTP] Belum ada OTP baru #16 elapsed=45s
+19:47:45 [WARNING] [playwright] [PW] Load attempt 1 failed: Page.goto: Target page, context or browser has been closed
+C
+19:47:45 [DEBUG] [otp] [OTP] OTP=035744 terlalu lama (received=2026-10-26T11:33:12Z) — skip
+19:47:45 [DEBUG] [otp] [OTP] Belum ada OTP baru #13 elapsed=36s
+19:47:46 [INFO] [runner] [Runner] SELESAI: 3 sukses | 0 gagal | 7 diskip
+19:50:37 [DEBUG] [otp] [OTP] Loaded 332 credentials dari emails.txt
+19:50:38 [INFO] [runner] [Runner] 2 email | 3 threads | proxy=ON
+19:50:38 [INFO] [runner] [Runner] Ctrl+C sekali = graceful | dua kali = force quit
+19:50:38 [INFO] [creator] ============================================================
+19:50:38 [INFO] [creator] [Creator] Starting: MaunePenta328@outlook.com
+19:50:38 [INFO] [creator] ============================================================
+19:50:38 [INFO] [creator] [Creator] USA Proxy session=om7sis23
+19:50:38 [INFO] [creator] [Creator] PRE — prime inbox MaunePenta328@outlook.com
+19:50:38 [INFO] [otp] [OTP] Priming inbox MaunePenta328@outlook.com...
+19:50:39 [INFO] [otp] [OTP] Prime OK
+19:50:39 [INFO] [creator] [Creator] Identity: Elizabeth Johnson | DOB=2001-07-01
+19:50:39 [INFO] [creator] [Creator] Starting Playwright (headless Chrome + USA proxy)...
+19:50:39 [INFO] [creator] ============================================================
+19:50:39 [INFO] [creator] [Creator] Starting: KostisBarclift492@outlook.com
+19:50:39 [INFO] [creator] ============================================================
+19:50:39 [INFO] [creator] [Creator] USA Proxy session=yovqgkgm
+19:50:39 [INFO] [creator] [Creator] PRE — prime inbox KostisBarclift492@outlook.com
+19:50:39 [INFO] [otp] [OTP] Priming inbox KostisBarclift492@outlook.com...
+19:50:39 [INFO] [playwright] [PW] Opening https://muse.ai
+19:50:41 [INFO] [otp] [OTP] Prime OK
+19:50:41 [INFO] [creator] [Creator] Identity: Mason Williams | DOB=1995-05-27
+19:50:41 [INFO] [creator] [Creator] Starting Playwright (headless Chrome + USA proxy)...
+19:50:42 [INFO] [playwright] [PW] Opening https://muse.ai
+19:50:52 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_homepage_1793019052.png
+19:50:52 [INFO] [playwright] [PW] Clicking 'Use phone or email'...
+19:50:52 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_use_email_click_1793019052.png
+19:50:52 [INFO] [playwright] [PW] Looking for 'Create account' or 'Sign up'...
+19:50:52 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_create_click_1793019052.png
+19:50:52 [INFO] [playwright] [PW] Looking for email input...
+19:50:52 [INFO] [playwright] [PW] Email input: input[placeholder*='email' i]
+19:50:55 [INFO] [playwright] [PW] Email entered: KostisBarclift492@outlook.com
+19:50:57 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_homepage_1793019056.png
+19:50:57 [INFO] [playwright] [PW] Clicking 'Use phone or email'...
+19:50:57 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_use_email_click_1793019057.png
+19:50:57 [INFO] [playwright] [PW] Looking for 'Create account' or 'Sign up'...
+19:50:57 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_create_click_1793019057.png
+19:50:57 [INFO] [playwright] [PW] Looking for email input...
+19:50:57 [INFO] [playwright] [PW] Email input: input[placeholder*='email' i]
+19:50:57 [INFO] [playwright] [PW] Submit via button[type='submit']
+19:50:59 [INFO] [playwright] [PW] Email entered: MaunePenta328@outlook.com
+19:51:00 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_email_submit_1793019060.png
+19:51:44 [INFO] [playwright] [PW] Getting OTP...
+19:51:44 [INFO] [otp] [OTP] Polling KostisBarclift492@outlook.com (max 180s, after=1793019104.7369812)
+19:51:44 [INFO] [playwright] [PW] Submit via button[type='submit']
+19:51:47 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:51:47 [DEBUG] [otp] [OTP] Belum ada OTP baru #1 elapsed=0s
+19:51:47 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_email_submit_1793019107.png
+19:51:47 [INFO] [playwright] [PW] Getting OTP...
+19:51:47 [INFO] [otp] [OTP] Polling MaunePenta328@outlook.com (max 180s, after=1793019107.8692384)
+19:51:48 [DEBUG] [otp] [OTP] OTP=979156 terlalu lama (received=2026-10-26T12:11:09Z) — skip
+19:51:48 [DEBUG] [otp] [OTP] Belum ada OTP baru #1 elapsed=0s
+19:51:51 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:51:51 [DEBUG] [otp] [OTP] Belum ada OTP baru #2 elapsed=3s
+19:51:53 [INFO] [otp] [OTP] OTP=623381 (attempt #2, elapsed=3s)
+19:51:53 [INFO] [playwright] [PW] OTP=623381
+19:51:53 [INFO] [playwright] [PW] OTP entered (single field)
+19:51:55 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:51:55 [DEBUG] [otp] [OTP] Belum ada OTP baru #3 elapsed=6s
+19:51:57 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_otp_1793019117.png
+19:51:57 [INFO] [playwright] [PW] Filling: Elizabeth Johnson | DOB=2001-07-01
+19:51:57 [INFO] [playwright] [PW] DOB via select dropdowns
+19:51:57 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_before_submit_1793019117.png
+19:51:58 [INFO] [playwright] [PW] Final submit via button:has-text('Confirm')
+19:51:59 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:51:59 [DEBUG] [otp] [OTP] Belum ada OTP baru #4 elapsed=9s
+19:52:04 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:52:04 [DEBUG] [otp] [OTP] Belum ada OTP baru #5 elapsed=12s
+19:52:08 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:52:08 [DEBUG] [otp] [OTP] Belum ada OTP baru #6 elapsed=15s
+19:52:10 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_submit_1793019126.png
+19:52:10 [INFO] [playwright] [PW] Staying at disclosure page (no credit card needed): https://muse.ai/access/disclosure
+19:52:10 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_at_disclosure_1793019130.png
+19:52:11 [INFO] [playwright] [PW] Waitlist API: {'status': 403, 'ok': False}
+19:52:13 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:52:13 [DEBUG] [otp] [OTP] Belum ada OTP baru #7 elapsed=18s
+19:52:13 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_waitlist_1793019133.png
+19:52:14 [INFO] [playwright] [PW] Set password: {'status': 403, 'ok': False}
+19:52:14 [INFO] [playwright] [PW] Redeeming B6OMPD
+19:52:17 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:52:17 [DEBUG] [otp] [OTP] Belum ada OTP baru #8 elapsed=21s
+19:52:22 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:52:22 [DEBUG] [otp] [OTP] Belum ada OTP baru #9 elapsed=24s
+19:52:27 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:52:27 [DEBUG] [otp] [OTP] Belum ada OTP baru #10 elapsed=27s
+19:52:31 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:52:31 [DEBUG] [otp] [OTP] Belum ada OTP baru #11 elapsed=30s
+19:52:34 [WARNING] [playwright] [PW] B6OMPD redeem failed - do manually
+19:52:34 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_redeem_1793019154.png
+19:52:34 [INFO] [playwright] [PW] Extracting cookies...
+19:52:34 [INFO] [playwright] [PW] Cookies: ['X-AB', 'datr', 'ig_did', 'wd', 'hatch_native_auth_temp', 'hatch_native_auth_device', 'dpr', 'hatch_sess', '__Host-hatch_one_tap', 'fs', '_ttp']
+19:52:34 [INFO] [playwright] [PW] Final URL: https://muse.ai/access/disclosure
+19:52:34 [INFO] [playwright] [PW] Session key: hatch_sess
+19:52:34 [INFO] [playwright] [PW] Result: success=True | url=https://muse.ai/access/disclosure
+19:52:34 [INFO] [creator] [Creator] SUCCESS: MaunePenta328@outlook.com | session=OK
+19:52:35 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:52:35 [DEBUG] [otp] [OTP] Belum ada OTP baru #12 elapsed=33s
+19:52:39 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:52:39 [DEBUG] [otp] [OTP] Belum ada OTP baru #13 elapsed=36s
+19:52:44 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:52:44 [DEBUG] [otp] [OTP] Belum ada OTP baru #14 elapsed=39s
+19:52:49 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:52:49 [DEBUG] [otp] [OTP] Belum ada OTP baru #15 elapsed=42s
+19:52:53 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:52:53 [DEBUG] [otp] [OTP] Belum ada OTP baru #16 elapsed=45s
+19:52:57 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:52:57 [DEBUG] [otp] [OTP] Belum ada OTP baru #17 elapsed=48s
+19:53:02 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:53:02 [DEBUG] [otp] [OTP] Belum ada OTP baru #18 elapsed=51s
+19:53:06 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:53:06 [DEBUG] [otp] [OTP] Belum ada OTP baru #19 elapsed=54s
+19:53:09 [WARNING] [otp] [OTP] Error: HTTPSConnectionPool(host='outlookreader.my.id', port=443): Max retries exceeded with url: /api/v1/otp (Caused by NameResolutionError("HTTPSConnection(host='outlookreader.my.id', port=443): Failed to resolve 'outlookreader.my.id' ([Errno 11004] getaddrinfo failed)"))
+19:53:09 [DEBUG] [otp] [OTP] Belum ada #20 elapsed=57s
+19:53:15 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:53:15 [DEBUG] [otp] [OTP] Belum ada OTP baru #21 elapsed=60s
+19:53:20 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:53:20 [DEBUG] [otp] [OTP] Belum ada OTP baru #22 elapsed=63s
+19:53:24 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:53:24 [DEBUG] [otp] [OTP] Belum ada OTP baru #23 elapsed=66s
+19:53:29 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:53:29 [DEBUG] [otp] [OTP] Belum ada OTP baru #24 elapsed=69s
+19:53:34 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:53:34 [DEBUG] [otp] [OTP] Belum ada OTP baru #25 elapsed=72s
+19:53:39 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:53:39 [DEBUG] [otp] [OTP] Belum ada OTP baru #26 elapsed=75s
+19:53:44 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:53:44 [DEBUG] [otp] [OTP] Belum ada OTP baru #27 elapsed=78s
+19:53:49 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:53:49 [DEBUG] [otp] [OTP] Belum ada OTP baru #28 elapsed=81s
+19:53:54 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:53:54 [DEBUG] [otp] [OTP] Belum ada OTP baru #29 elapsed=84s
+19:53:58 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:53:58 [DEBUG] [otp] [OTP] Belum ada OTP baru #30 elapsed=87s
+19:54:03 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:54:03 [DEBUG] [otp] [OTP] Belum ada OTP baru #31 elapsed=90s
+19:54:08 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:54:08 [DEBUG] [otp] [OTP] Belum ada OTP baru #32 elapsed=93s
+19:54:12 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:54:12 [DEBUG] [otp] [OTP] Belum ada OTP baru #33 elapsed=96s
+19:54:17 [DEBUG] [otp] [OTP] OTP=684309 terlalu lama (received=2026-10-26T12:51:12Z) — skip
+19:54:17 [DEBUG] [otp] [OTP] Belum ada OTP baru #34 elapsed=99s
+19:54:18 [INFO] [runner] [Runner] SELESAI: 1 sukses | 0 gagal | 1 diskip
+19:56:45 [DEBUG] [otp] [OTP] Loaded 332 credentials dari emails.txt
+19:56:45 [INFO] [runner] [Runner] 1 email | 3 threads | proxy=ON
+19:56:45 [INFO] [runner] [Runner] Ctrl+C sekali = graceful | dua kali = force quit
+19:56:45 [INFO] [creator] ============================================================
+19:56:45 [INFO] [creator] [Creator] Starting: MaunePenta328@outlook.com
+19:56:45 [INFO] [creator] ============================================================
+19:56:45 [INFO] [creator] [Creator] USA Proxy session=wv1n36fx
+19:56:45 [INFO] [creator] [Creator] PRE — prime inbox MaunePenta328@outlook.com
+19:56:45 [INFO] [otp] [OTP] Priming inbox MaunePenta328@outlook.com...
+19:56:47 [INFO] [otp] [OTP] Prime OK
+19:56:47 [INFO] [creator] [Creator] Identity: Olivia Miller | DOB=1992-08-24
+19:56:47 [INFO] [creator] [Creator] Starting Playwright (headless Chrome + USA proxy)...
+19:56:48 [INFO] [playwright] [PW] Opening https://muse.ai
+19:56:52 [WARNING] [playwright] [PW] Load attempt 1 failed: Page.goto: net::ERR_CONNECTION_CLOSED at https://muse.ai/
+Ca
+19:57:01 [WARNING] [playwright] [PW] Load attempt 2 failed: Page.goto: net::ERR_CONNECTION_CLOSED at https://muse.ai/
+Ca
+19:57:09 [WARNING] [playwright] [PW] Load attempt 3 failed: Page.goto: net::ERR_CONNECTION_CLOSED at https://muse.ai/
+Ca
+19:57:09 [ERROR] [playwright] [PW] Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://muse.ai/
+Call log:
+  - navigating to "https://muse.ai/", waiting until "domcontentloaded"
+
+19:57:09 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_pw_error_1793019429.png
+19:57:09 [ERROR] [creator] [Creator] FAILED: MaunePenta328@outlook.com — Page.goto: net::ERR_CONNECTION_CLOSED at https://muse.ai/
+Call log:
+  - navigating to "https://muse.ai/", waiting until "domcontentloaded"
+
+19:57:09 [INFO] [runner] [Runner] SELESAI: 0 sukses | 1 gagal | 0 diskip
+19:59:34 [DEBUG] [otp] [OTP] Loaded 332 credentials dari emails.txt
+19:59:34 [INFO] [runner] [Runner] 1 email | 3 threads | proxy=ON
+19:59:34 [INFO] [runner] [Runner] Ctrl+C sekali = graceful | dua kali = force quit
+19:59:34 [INFO] [creator] ============================================================
+19:59:34 [INFO] [creator] [Creator] Starting: MaunePenta328@outlook.com
+19:59:34 [INFO] [creator] ============================================================
+19:59:34 [INFO] [creator] [Creator] USA Proxy session=22wvwe17
+19:59:34 [INFO] [creator] [Creator] PRE — prime inbox MaunePenta328@outlook.com
+19:59:34 [INFO] [otp] [OTP] Priming inbox MaunePenta328@outlook.com...
+19:59:36 [INFO] [otp] [OTP] Prime OK
+19:59:36 [INFO] [creator] [Creator] Identity: Isabella Lewis | DOB=1988-04-26
+19:59:36 [INFO] [creator] [Creator] Starting Playwright (headless Chrome + USA proxy)...
+19:59:36 [INFO] [playwright] [PW] Opening https://muse.ai
+20:00:06 [WARNING] [playwright] [PW] Load attempt 1 failed: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigatin
+20:00:41 [WARNING] [playwright] [PW] Load attempt 2 failed: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigatin
+20:00:56 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_homepage_1793019656.png
+20:00:56 [INFO] [playwright] [PW] Clicking 'Use phone or email'...
+20:00:56 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_use_email_click_1793019656.png
+20:00:56 [INFO] [playwright] [PW] Looking for 'Create account' or 'Sign up'...
+20:00:56 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_create_click_1793019656.png
+20:00:56 [INFO] [playwright] [PW] Looking for email input...
+20:00:56 [INFO] [playwright] [PW] Email input: input[placeholder*='email' i]
+20:00:59 [INFO] [playwright] [PW] Email entered: MaunePenta328@outlook.com
+20:01:00 [INFO] [playwright] [PW] Submit via button[type='submit']
+20:01:03 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_email_submit_1793019663.png
+20:01:03 [INFO] [playwright] [PW] Getting OTP...
+20:01:03 [INFO] [otp] [OTP] Polling MaunePenta328@outlook.com (max 180s, after=1793019663.1494575)
+20:01:05 [DEBUG] [otp] [OTP] OTP=59474096 terlalu lama (received=2026-10-26T12:57:05Z) — skip
+20:01:05 [DEBUG] [otp] [OTP] Belum ada OTP baru #1 elapsed=0s
+20:01:10 [INFO] [otp] [OTP] OTP=228663 (attempt #2, elapsed=3s)
+20:01:10 [INFO] [playwright] [PW] OTP=228663
+20:01:10 [INFO] [playwright] [PW] OTP entered (single field)
+20:01:14 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_otp_1793019674.png
+20:01:14 [INFO] [playwright] [PW] Filling: Isabella Lewis | DOB=1988-04-26
+20:01:14 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_before_submit_1793019674.png
+20:01:26 [INFO] [playwright] [PW] Final submit via button:has-text('Confirm')
+20:01:34 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_submit_1793019694.png
+20:01:34 [INFO] [playwright] [PW] Staying at disclosure page (no credit card needed): https://muse.ai/access/verification
+20:01:34 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_at_disclosure_1793019694.png
+20:01:36 [INFO] [playwright] [PW] Waitlist API: {'status': 403, 'ok': False}
+20:01:38 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_waitlist_1793019698.png
+20:01:39 [INFO] [playwright] [PW] Set password: {'status': 403, 'ok': False}
+20:01:39 [INFO] [playwright] [PW] Redeeming B6OMPD
+20:01:59 [WARNING] [playwright] [PW] B6OMPD redeem failed - do manually
+20:01:59 [INFO] [playwright] [PW] Screenshot: d:/Muse AI Creator/logs/pw_after_redeem_1793019719.png
+20:01:59 [INFO] [playwright] [PW] Extracting cookies...
+20:01:59 [INFO] [playwright] [PW] Cookies: ['X-AB', 'datr', 'ig_did', 'wd', 'dpr', 'hatch_native_auth_temp', 'hatch_native_auth_device', '_fbp', 'fr', 'hatch_sess', '__Host-hatch_one_tap', 'fs']
+20:01:59 [INFO] [playwright] [PW] Final URL: https://muse.ai/access/verification
+20:01:59 [INFO] [playwright] [PW] Session key: hatch_sess
+20:01:59 [INFO] [playwright] [PW] Result: success=True | url=https://muse.ai/access/verification
+20:02:00 [INFO] [creator] [Creator] SUCCESS: MaunePenta328@outlook.com | session=OK
+20:02:00 [INFO] [runner] [Runner] SELESAI: 1 sukses | 0 gagal | 0 diskip
